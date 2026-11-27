@@ -5,7 +5,7 @@
 ## Mission
 Not captured yet. Ask the learner why they are learning AI engineering and what they want to build by the end.
 
-Working setup: WSL Ubuntu, repo at `~/code/ai-engineering-from-scratch-abdul`, branch `my-progress`, own work under `my-work/`. Hardware: NVIDIA GeForce RTX 3080 Laptop GPU (16 GB VRAM, compute capability 8.6), PyTorch 2.6.0+cu124 in `.venv`. The environment is being rebuilt after the D: drive failure on 2026-11-19.
+Working setup: WSL distro `Ubuntu-24.04` on C:, user `poweruser`, repo at `~/code/ai-engineering-from-scratch-abdul`, branch `my-progress`, own work under `my-work/`. Hardware: NVIDIA GeForce RTX 3080 Laptop GPU (16 GB VRAM, compute capability 8.6), PyTorch 2.6.0+cu124 in `.venv` (Python 3.12), Node 22. Rebuilt and GPU-checked on 2026-11-27, after the D: drive failure on 2026-11-19.
 
 ## Placement
 - Date: 2026-11-19
