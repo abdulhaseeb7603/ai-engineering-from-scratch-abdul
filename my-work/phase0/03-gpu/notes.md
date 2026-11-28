@@ -29,3 +29,14 @@ The two Python files and this table were written by the tutor at my request. The
 Skipped: it is for people without a local GPU.
 
 ## Exercise 3
+
+Measured GPU memory: 17.179344896 GB (about 16 GiB).
+
+My answer: counting 16 billion bytes, an 8 billion parameter fp16 model would fill the whole memory. To leave room for other things, I would run a 7 billion parameter model in fp16.
+
+Check:
+
+- The method is right: bytes / 2 = parameters in fp16.
+- With the measured 17.18 billion bytes, the completely full limit is about 8.6 billion parameters, not 8.
+- A 7B model needs about 14 GB for its weights alone. That leaves about 3.2 GB on an empty card.
+- On 2026-11-28, other programs were already using about 2.1 GB, leaving about 14.9 GB free. A 7B fp16 model would then have only about 0.9 GB spare, which is tight. Check free memory, not only total memory.

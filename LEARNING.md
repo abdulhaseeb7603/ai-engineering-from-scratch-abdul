@@ -44,5 +44,7 @@ Total for Do phases: ~1170 hours.
 |------|--------|------|------|
 | 2026-11-17 | 00/01-dev-environment | 3/3 | Hello world in Python, TypeScript and Rust under `my-work/phase0/01-hello/`, committed as f1c6a545. Julia (Exercise 3) skipped by choice. |
 | 2026-11-17 | 00/02-git-and-collaboration | 3/3 | Exercises covered by the existing fork, branch and `.gitignore`; no files under `my-work/` for it. |
+| 2026-11-28 | 00/03-gpu-setup-and-cloud | 3/3 | Work in `my-work/phase0/03-gpu/`. Exercise 1 code written and run by the tutor at my request: GPU 10-12x faster on the first multiply, about 54x after warm-up. Exercise 2 (Colab) skipped, local GPU. Exercise 3 answered by me. New to PyTorch: explain code from zero. |
 
 ## Review queue
+- 00/03: when sizing a model, use measured GPU memory (17.18 GB, which is about 16 GiB) and check free memory, not only total. A 7B fp16 model is tight when other apps are using the GPU.
