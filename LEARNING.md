@@ -49,6 +49,7 @@ Total for Do phases: ~1170 hours.
 | 2026-12-11 | 00/05-jupyter-notebooks | 2/3 | Notebooks in `my-work/phase0/05-jupyter/`, done by me: ex1 NumPy about 12x faster than a list comprehension (393 µs vs 4.63 ms); ex2 CSV table and bar chart, clean restart-and-run-all. Exercise 3 (Colab) skipped, local GPU. Missed Q2: read "top to bottom" as ruling out out-of-order runs. |
 | 2026-12-11 | 00/06-python-environments | 2/3 | Know the basics; took the quiz first and skipped the 4 exercises by choice. Missed Q1 (how to check which Python runs). |
 | 2026-12-11 | 00/07-docker-for-ai | 1/2 | Quiz only; exercises skipped by choice. Q1 (volumes) unscored practice after I asked what a volume is, then answered correctly. Missed Q3 (Compose networking). |
+| 2026-12-11 | 00/08-editor-setup | 3/3 | Quiz only; exercises skipped by choice. Note: basic type checking catches wrong types and arguments, not tensor shape mismatches (shapes are known at run time). |
 
 ## Review queue
 - 00/07: in Docker Compose, services reach each other by service name on the shared network (`http://qdrant:6333`); inside a container, `localhost` is that container itself.
