@@ -50,6 +50,7 @@ Total for Do phases: ~1170 hours.
 | 2026-12-11 | 00/06-python-environments | 2/3 | Know the basics; took the quiz first and skipped the 4 exercises by choice. Missed Q1 (how to check which Python runs). |
 | 2026-12-11 | 00/07-docker-for-ai | 1/2 | Quiz only; exercises skipped by choice. Q1 (volumes) unscored practice after I asked what a volume is, then answered correctly. Missed Q3 (Compose networking). |
 | 2026-12-11 | 00/08-editor-setup | 3/3 | Quiz only; exercises skipped by choice. Note: basic type checking catches wrong types and arguments, not tensor shape mismatches (shapes are known at run time). |
+| 2026-12-11 | 00/09-data-management | 3/3 | Full lesson, all 4 exercises done by me: MRPC 3668/408/1725; C4 streamed 45,855 then 68,751 rows in 10 s; Parquet about 1.5x smaller than CSV on short text; 70/15/15 split 5971/1279/1280, same result with seed 42 in a fresh process. |
 
 ## Review queue
 - 00/07: in Docker Compose, services reach each other by service name on the shared network (`http://qdrant:6333`); inside a container, `localhost` is that container itself.
