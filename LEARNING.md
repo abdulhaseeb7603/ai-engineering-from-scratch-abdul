@@ -48,8 +48,10 @@ Total for Do phases: ~1170 hours.
 | 2026-11-28 | 00/04-apis-and-keys | 2/3 | I know much of this as a developer. Code in `my-work/phase0/04-apis/` written by the tutor at my request. Exercise 3 (run by the tutor): fake key gave 401 `authentication_error`. Exercises 1 and 2 done 2026-11-29 (run by the tutor with my key): SDK and raw HTTP both worked, 18 tokens in and 73 out each; same fields, SDK gives objects and raw HTTP gives dicts. |
 | 2026-12-11 | 00/05-jupyter-notebooks | 2/3 | Notebooks in `my-work/phase0/05-jupyter/`, done by me: ex1 NumPy about 12x faster than a list comprehension (393 µs vs 4.63 ms); ex2 CSV table and bar chart, clean restart-and-run-all. Exercise 3 (Colab) skipped, local GPU. Missed Q2: read "top to bottom" as ruling out out-of-order runs. |
 | 2026-12-11 | 00/06-python-environments | 2/3 | Know the basics; took the quiz first and skipped the 4 exercises by choice. Missed Q1 (how to check which Python runs). |
+| 2026-12-11 | 00/07-docker-for-ai | 1/2 | Quiz only; exercises skipped by choice. Q1 (volumes) unscored practice after I asked what a volume is, then answered correctly. Missed Q3 (Compose networking). |
 
 ## Review queue
+- 00/07: in Docker Compose, services reach each other by service name on the shared network (`http://qdrant:6333`); inside a container, `localhost` is that container itself.
 - 00/06: `which python` shows which interpreter runs (`.venv/bin/python` vs `/usr/bin/python3`); `pip --version` numbers don't tell you. uv-made venvs have no pip: use `uv pip`.
 - 00/05: a notebook can work for you only because you ran cells out of order; someone running it fresh, top to bottom, then hits the error. Use Kernel > Restart Kernel and Run All Cells before sharing.
 - 00/04: Anthropic API keys go in the `x-api-key` header; `Authorization: Bearer` is for OAuth tokens.
