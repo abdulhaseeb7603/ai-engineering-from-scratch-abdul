@@ -46,7 +46,9 @@ Total for Do phases: ~1170 hours.
 | 2026-11-17 | 00/02-git-and-collaboration | 3/3 | Exercises covered by the existing fork, branch and `.gitignore`; no files under `my-work/` for it. |
 | 2026-11-28 | 00/03-gpu-setup-and-cloud | 3/3 | Work in `my-work/phase0/03-gpu/`. Exercise 1 code written and run by the tutor at my request: GPU 10-12x faster on the first multiply, about 54x after warm-up. Exercise 2 (Colab) skipped, local GPU. Exercise 3 answered by me. New to PyTorch: explain code from zero. |
 | 2026-11-28 | 00/04-apis-and-keys | 2/3 | I know much of this as a developer. Code in `my-work/phase0/04-apis/` written by the tutor at my request. Exercise 3 (run by the tutor): fake key gave 401 `authentication_error`. Exercises 1 and 2 done 2026-11-29 (run by the tutor with my key): SDK and raw HTTP both worked, 18 tokens in and 73 out each; same fields, SDK gives objects and raw HTTP gives dicts. |
+| 2026-12-11 | 00/05-jupyter-notebooks | 2/3 | Notebooks in `my-work/phase0/05-jupyter/`, done by me: ex1 NumPy about 12x faster than a list comprehension (393 µs vs 4.63 ms); ex2 CSV table and bar chart, clean restart-and-run-all. Exercise 3 (Colab) skipped, local GPU. Missed Q2: read "top to bottom" as ruling out out-of-order runs. |
 
 ## Review queue
+- 00/05: a notebook can work for you only because you ran cells out of order; someone running it fresh, top to bottom, then hits the error. Use Kernel > Restart Kernel and Run All Cells before sharing.
 - 00/04: Anthropic API keys go in the `x-api-key` header; `Authorization: Bearer` is for OAuth tokens.
 - 00/03: when sizing a model, use measured GPU memory (17.18 GB, which is about 16 GiB) and check free memory, not only total. A 7B fp16 model is tight when other apps are using the GPU.
