@@ -53,8 +53,10 @@ Total for Do phases: ~1170 hours.
 | 2026-12-11 | 00/09-data-management | 3/3 | Full lesson, all 4 exercises done by me: MRPC 3668/408/1725; C4 streamed 45,855 then 68,751 rows in 10 s; Parquet about 1.5x smaller than CSV on short text; 70/15/15 split 5971/1279/1280, same result with seed 42 in a fresh process. |
 | 2026-12-11 | 00/10-terminal-and-shell | 3/3 | Quiz only; exercises skipped by choice. |
 | 2026-12-12 | 00/11-linux-for-ai | 3/3 | Read the full lesson; exercises skipped by choice. |
+| 2026-12-12 | 00/12-debugging-and-profiling | 2/3 | Full lesson. Exercise 1 done by me in `my-work/phase0/12-debug/`: ran the toolkit, then `/ 0` in the model gave a NaN loss and NaN gradients in all 4 parameters, caught by `detect_nan`. Exercises 2-5 deferred to Phases 2-3; `train_debug.py` written by the tutor for them. Missed Q2 (data loading is the usual bottleneck). |
 
 ## Review queue
+- 00/12: the most common profiling finding is that data loading takes more time than the forward and backward passes combined. Fix with `DataLoader(num_workers>0)`, not a faster GPU.
 - 00/07: in Docker Compose, services reach each other by service name on the shared network (`http://qdrant:6333`); inside a container, `localhost` is that container itself.
 - 00/06: `which python` shows which interpreter runs (`.venv/bin/python` vs `/usr/bin/python3`); `pip --version` numbers don't tell you. uv-made venvs have no pip: use `uv pip`.
 - 00/05: a notebook can work for you only because you ran cells out of order; someone running it fresh, top to bottom, then hits the error. Use Kernel > Restart Kernel and Run All Cells before sharing.
