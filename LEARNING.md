@@ -52,6 +52,7 @@ Total for Do phases: ~1170 hours.
 | 2026-12-11 | 00/08-editor-setup | 3/3 | Quiz only; exercises skipped by choice. Note: basic type checking catches wrong types and arguments, not tensor shape mismatches (shapes are known at run time). |
 | 2026-12-11 | 00/09-data-management | 3/3 | Full lesson, all 4 exercises done by me: MRPC 3668/408/1725; C4 streamed 45,855 then 68,751 rows in 10 s; Parquet about 1.5x smaller than CSV on short text; 70/15/15 split 5971/1279/1280, same result with seed 42 in a fresh process. |
 | 2026-12-11 | 00/10-terminal-and-shell | 3/3 | Quiz only; exercises skipped by choice. |
+| 2026-12-12 | 00/11-linux-for-ai | 3/3 | Read the full lesson; exercises skipped by choice. |
 
 ## Review queue
 - 00/07: in Docker Compose, services reach each other by service name on the shared network (`http://qdrant:6333`); inside a container, `localhost` is that container itself.
